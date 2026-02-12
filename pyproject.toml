@@ -1,5 +1,5 @@
 [project]
-name = "things-mcp"
+name = "iflow-mcp_hald-things-mcp"
 version = "0.7.2"
 description = "Things app Model Context Protocol (MCP) server"
 readme = "README.md"
@@ -31,7 +31,7 @@ test = [
 ]
 
 [project.scripts]
-things-mcp = "things_mcp.server:main"
+iflow-mcp_hald-things-mcp = "things_mcp.server:main"
 
 [project.urls]
 Homepage = "https://github.com/hald/things-mcp"
